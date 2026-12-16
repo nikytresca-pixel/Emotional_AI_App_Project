@@ -8,6 +8,14 @@ Emotional AI is an academic team project by Nicole Tresca and Pietro Giacalone, 
 
 The portfolio refresh reorganized frontend assets, introduced shared CSS and JavaScript, corrected local links, and added keyboard focus styling, responsive navigation and reduced-motion support. These are implementation changes, not evidence of validated usability or accessibility conformance.
 
+<!-- original-canva-visuals -->
+### Original User-Centered Design lifecycle
+
+![Original academic slide 14: The Development Life Cycle User-Centered Design](../assets/images/portfolio/original-ucd-lifecycle.png)
+
+*Original presentation, slide 14. Historical design approach; not evidence of measured usability outcomes.*
+<!-- /original-canva-visuals -->
+
 ## 2. Problem hypothesis
 
 Digital interfaces can communicate feedback without taking sufficient account of a user's context or preferences. Emotion-related visual cues may support a more considerate interaction, but they can also be ambiguous, culturally dependent or unwanted. The opportunity is to explore supportive feedback without assuming that a system can reliably infer a person's internal state.

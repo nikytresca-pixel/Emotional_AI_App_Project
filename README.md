@@ -1,5 +1,11 @@
 # Emotional AI — Beyond the Interface
 
+<!-- original-canva-visuals -->
+![Original academic presentation cover: Beyond the Interface](assets/images/portfolio/original-cover.png)
+
+*Original academic presentation, Nicole Tresca and Pietro Giacalone, University of Bologna.*
+<!-- /original-canva-visuals -->
+
 Academic Human–Computer Interaction (HCI) project combining an experimental mobile application, image classification and adaptive user interface design.
 
 **Current release:** educational website, retrospective product documentation and model recovery results. The original mobile application and recovered model are not distributed in this repository. A new interactive web application is planned, not deployed.
@@ -7,6 +13,12 @@ Academic Human–Computer Interaction (HCI) project combining an experimental mo
 ## Project overview
 
 The original team project explored user-centered design, usability and affective computing. According to the original presentation, the team developed a mobile prototype using MIT App Inventor and Google Teachable Machine. Camera images were classified into four expression categories (Happy, Sad, Angry, Bored), with the predicted class informing visual feedback such as background colors and reaction icons. The original app source is currently unavailable, so its implementation cannot be independently reproduced here.
+
+## Original application — implementation evidence
+
+![Original academic slide 9: Dynamic UIs and MIT Blocks](assets/images/portfolio/original-mit-blocks.png)
+
+*Original presentation, slide 9. Historical implementation evidence, not a screenshot of a currently deployed app.*
 
 ## Model recovery and preliminary findings
 
@@ -18,6 +30,10 @@ In December 2026, the original exported model dated 29 December 2025 was recover
 - The model files remain in a private local backup pending redistribution and data provenance review. The original training data and mobile app source are unavailable.
 
 See the [model card and recovery results](docs/model-card.md) for the test conditions and limitations.
+
+![Negative controls: Sad scores 74.56%, 81.66%, 90.24% for black, gray and white images without faces](assets/images/portfolio/model-negative-controls.svg)
+
+*Local recovery experiment, 16 December 2026. Output scores are not accuracy or actual emotions.*
 
 ## Product management and roadmap
 

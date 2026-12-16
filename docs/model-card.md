@@ -35,6 +35,10 @@ A second private image inference lab processed three uniform, face-free negative
 
 All three controls received Sad as the highest-scoring category. No ground-truth emotion exists for these images. A 90% maximum-score threshold would still accept the white image. This is a limited observation of unsuitable-input behavior, not evidence of population-level bias or a calibrated probability. No real-image evaluation or accuracy estimate has been completed.
 
+<!-- original-canva-visuals -->
+![Negative controls: black 74.56%, gray 81.66%, white 90.24% assigned to Sad](../assets/images/portfolio/model-negative-controls.svg)
+<!-- /original-canva-visuals -->
+
 ## Intended scope and limitations
 
 Experimental educational exploration of image classification and adaptive interfaces. Facial expressions cannot establish internal emotional states. There is no verified face detector or unknown/rejection class. The training population, dataset consent, representativeness, generalization, accuracy, calibration and subgroup performance are unknown. Not intended for diagnosis, surveillance, employment or educational assessment, or other high-stakes decisions.

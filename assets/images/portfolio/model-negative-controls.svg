@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
+<title id="title">Recovered model: negative controls</title>
+<desc id="desc">The highest-scoring class was Sad for each face-free image: black 74.56%, gray 81.66%, white 90.24%. These are output scores, not accuracy or actual emotions.</desc>
+<rect width="1120" height="470" rx="24" fill="#101a31"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f1f5f9">
+<text x="45" y="58" font-size="34" font-weight="bold">Recovered model: negative controls</text>
+<text x="45" y="92" font-size="20" fill="#b9c9e2">16 Dec 2026 | 538,708 parameters | TensorFlow.js 4.22.0 (CPU)</text>
+<text x="45" y="130" font-size="18" fill="#b9c9e2">Three uniform images without faces — score assigned to Sad</text>
+<rect x="46" y="158" width="36" height="36" rx="5" fill="#080b12" stroke="#b9c9e2"/><text x="96" y="183" font-size="22">Black</text><rect x="215" y="158" width="700" height="36" rx="5" fill="#263754"/><rect x="215" y="158" width="521.92" height="36" rx="5" fill="#67e8f9"/><text x="940" y="184" font-size="23" font-weight="bold">74.56%</text>
+<rect x="46" y="224" width="36" height="36" rx="5" fill="#808080" stroke="#b9c9e2"/><text x="96" y="249" font-size="22">Gray</text><rect x="215" y="224" width="700" height="36" rx="5" fill="#263754"/><rect x="215" y="224" width="571.62" height="36" rx="5" fill="#67e8f9"/><text x="940" y="250" font-size="23" font-weight="bold">81.66%</text>
+<rect x="46" y="290" width="36" height="36" rx="5" fill="#ffffff" stroke="#b9c9e2"/><text x="96" y="315" font-size="22">White</text><rect x="215" y="290" width="700" height="36" rx="5" fill="#263754"/><rect x="215" y="290" width="631.68" height="36" rx="5" fill="#67e8f9"/><text x="940" y="316" font-size="23" font-weight="bold">90.24%</text>
+<path d="M215 350v7" stroke="#b9c9e2"/><text x="215" y="378" text-anchor="middle" font-size="16" fill="#b9c9e2">0%</text>
+<path d="M355 350v7" stroke="#b9c9e2"/><text x="355" y="378" text-anchor="middle" font-size="16" fill="#b9c9e2">20%</text>
+<path d="M495 350v7" stroke="#b9c9e2"/><text x="495" y="378" text-anchor="middle" font-size="16" fill="#b9c9e2">40%</text>
+<path d="M635 350v7" stroke="#b9c9e2"/><text x="635" y="378" text-anchor="middle" font-size="16" fill="#b9c9e2">60%</text>
+<path d="M775 350v7" stroke="#b9c9e2"/><text x="775" y="378" text-anchor="middle" font-size="16" fill="#b9c9e2">80%</text>
+<path d="M915 350v7" stroke="#b9c9e2"/><text x="915" y="378" text-anchor="middle" font-size="16" fill="#b9c9e2">100%</text>
+<path d="M215 350H915" stroke="#b9c9e2"/>
+<text x="45" y="418" font-size="21" font-weight="bold" fill="#fbbf24">High scores can occur for unsuitable inputs.</text>
+<text x="45" y="446" font-size="17" fill="#b9c9e2">Not an accuracy estimate or a measurement of a person's emotional state. Model not publicly distributed.</text>
+</g></svg>
