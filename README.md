@@ -1,80 +1,68 @@
-# Emotional AI — Human–Computer Interaction
+# Emotional AI — Beyond the Interface
 
-An academic web project exploring human-centered design, affective computing, and the role of artificial intelligence in digital interactions.
+Academic Human–Computer Interaction (HCI) project combining an experimental mobile application, image classification and adaptive user interface design.
 
-## Overview
+**Current release:** educational website, retrospective product documentation and model recovery results. The original mobile application and recovered model are not distributed in this repository. A new interactive web application is planned, not deployed.
 
-The website introduces the evolution of Human–Computer Interaction (HCI), the importance of user-centered and responsive design, and the opportunities and limitations of emotionally adaptive interfaces. It illustrates four emotional states through visual interface concepts: happiness, sadness, anger, and boredom.
+## Project overview
 
-The repository is a **static presentation website**, not a standalone emotion-recognition application. The underlying application, model, training data, and evaluation are not included here. No claim about emotion-recognition accuracy or clinical effectiveness is made.
+The original team project explored user-centered design, usability and affective computing. According to the original presentation, the team developed a mobile prototype using MIT App Inventor and Google Teachable Machine. Camera images were classified into four expression categories (Happy, Sad, Angry, Bored), with the predicted class informing visual feedback such as background colors and reaction icons. The original app source is currently unavailable, so its implementation cannot be independently reproduced here.
 
-## Explore the project
+## Model recovery and preliminary findings
+
+In December 2026, the original exported model dated 29 December 2025 was recovered from its hosted artifacts and tested locally using TensorFlow.js 4.22.0 (CPU). The recovered model has 538,708 parameters, a 224 × 224 × 3 input and four output scores.
+
+- Model loading and synthetic inference succeeded.
+- Three uniform images without faces all produced Sad as the highest-scoring class (74.56%, 81.66%, 90.24%).
+- These negative controls reveal a concrete limitation: high output scores can occur for unsuitable inputs. They do not measure accuracy or establish a general class bias.
+- The model files remain in a private local backup pending redistribution and data provenance review. The original training data and mobile app source are unavailable.
+
+See the [model card and recovery results](docs/model-card.md) for the test conditions and limitations.
+
+## Product management and roadmap
+
+- [Product case study](docs/product-case-study.md) — Original project, product hypotheses, recovery findings and proposed redevelopment.
+- [Product backlog](docs/product-backlog.md) — Priorities, acceptance criteria and planned validation.
+
+## Explore the website
 
 | Page | Content |
 | --- | --- |
-| [Home](index.html) | Introduction to the project |
+| [Home](index.html) | Introduction |
 | [Evolution of HCI](Evolution.html) | Historical development of HCI |
-| [Why the user matters](User.html) | User-centered design, responsive interfaces, and emotion icons |
-| [Future of HCI](Future.html) | AI, affective computing, and ethical considerations |
-| [App concept](Download.html) | Application concept and availability status |
+| [Why the user matters](User.html) | User-centered design and emotion icons |
+| [Future of HCI](Future.html) | AI and ethical considerations |
+| [App concept](Download.html) | Original application and recovery status |
 | [Team](Contact.html) | Project authors |
-
-## Product Management Case Study
-
-This retrospective case study explores the product management
-dimension of Emotional AI, distinguishing the existing academic
-deliverable from proposed future developments.
-
-- [Product Case Study](docs/product-case-study.md) — Product vision, user needs, MVP scope, success metrics and Responsible AI.
-- [Product Backlog & Roadmap](docs/product-backlog.md) — Prioritized user stories, acceptance criteria and delivery planning.
 
 ## Technology
 
-- HTML5 and CSS3
-- Vanilla JavaScript (no external JavaScript library required)
-- Responsive layout and animated visual elements
+| Original academic project | Portfolio refresh and recovery |
+| --- | --- |
+| MIT App Inventor | Refactored HTML5 and CSS3 website |
+| Google Teachable Machine (image classification) | Vanilla JavaScript; jQuery removed |
+| HTML, CSS and jQuery | TensorFlow.js 4.22.0 in a separate private test environment |
 
-## Project structure
-
-- Root HTML files: website pages and legacy homepage redirect.
-- `assets/css/`: shared, page-specific and accessibility styles.
-- `assets/js/`: optional shared decorative background.
-- `assets/images/`: images used by the website and favicon.
-- Unused original media remain at the repository root pending rights and privacy review.
+The website is static and needs no build step. The core content and navigation are designed to remain usable without JavaScript. Some illustrative images and fonts use external services. Full browser and accessibility validation remains pending.
 
 ## Run locally
-
-Clone the repository and serve the files using Python 3 (no Python packages or build step required):
 
 ```bash
 git clone https://github.com/nikytresca-pixel/Emotional_AI_App_Project.git
 cd Emotional_AI_App_Project
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open <http://localhost:8000/> in a browser. The core navigation and content work without JavaScript. The decorative background uses local JavaScript; external fonts and some illustrative images still require an internet connection.
+Open <http://127.0.0.1:8000/>. This runs the educational website, not the recovered classifier.
 
-## Responsible AI and limitations
+## Responsible AI and future work
 
-- Emotional expressions are not reliable ground truth for a person's internal state. Any future inference feature would require careful validation across users and contexts.
-- A future implementation should address informed consent, data minimization, uncertainty, bias, accessibility, and user control.
-- The current website is educational and is not intended for diagnosis, treatment, or high-stakes decisions.
-- The original app download QR code is not displayed in the revised website until its destination, availability, and privacy implications are verified.
+Facial expressions do not establish a person's actual emotional state. The model has no verified face detector or rejection class, and its accuracy, calibration, robustness and demographic performance are unknown. No clinical, workplace, educational assessment or other high-stakes use is intended.
 
-## Future improvements
+Future work: review original data and publication permissions, evaluate appropriate and inappropriate inputs, explore local browser inference and input rejection, provide voluntary participation and manual override, and validate usability before any interactive public demo. See the backlog for details.
 
-- Document the intended audience, user needs, and product requirements.
-- Add an independently verified app demo and screenshots, if available and authorized.
-- Evaluate keyboard navigation, responsive layout and accessibility in multiple browsers.
-- Verify image attribution, external dependencies, and publication permissions.
-- Document individual team contributions and any usability evaluation with supporting evidence.
-
-## Authors
+## Authors and rights
 
 Nicole Tresca and Pietro Giacalone — Master's degree programme in Digital Transformation Management, University of Bologna.
 
-Academic team project. Individual contributions are not specified here pending confirmation by the authors.
-
-## License
-
-No open-source license has been assigned. A license and the rights to redistribute third-party assets should be agreed before reuse or redistribution.
+Original academic team project. Individual contributions are not yet documented. No open-source license has been assigned; redistribution rights for original media, third-party imagery and the model require review. Publication of this documentation does not grant those rights.

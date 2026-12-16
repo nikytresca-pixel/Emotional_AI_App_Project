@@ -4,7 +4,7 @@
 
 ## 1. Context and existing deliverable
 
-Emotional AI is an academic team project by Nicole Tresca and Pietro Giacalone, Master's programme in Digital Transformation Management, University of Bologna. The existing repository contains a static educational website about Human–Computer Interaction (HCI), user-centered design, responsive interfaces, affective computing and responsible AI. Four visual concepts represent happiness, sadness, anger and boredom. The original standalone application is not included in the repository; its implementation and availability have not been independently verified.
+Emotional AI is an academic team project by Nicole Tresca and Pietro Giacalone, Master's programme in Digital Transformation Management, University of Bologna. The existing repository contains a static educational website about Human–Computer Interaction (HCI), user-centered design, responsive interfaces, affective computing and responsible AI. Four visual concepts represent happiness, sadness, anger and boredom. The original presentation documents a mobile prototype built with MIT App Inventor and Google Teachable Machine, using camera-based image classification and adaptive visual feedback. Its source is unavailable. The exported classifier was recovered and executed locally in December 2026; see the [model card](model-card.md) for observed results. The classifier is not distributed here.
 
 The portfolio refresh reorganized frontend assets, introduced shared CSS and JavaScript, corrected local links, and added keyboard focus styling, responsive navigation and reduced-motion support. These are implementation changes, not evidence of validated usability or accessibility conformance.
 
@@ -35,7 +35,11 @@ Proposed discovery: interview consenting adult participants about feedback prefe
 
 A small browser-based interaction using explicit user selection and deterministic feedback is a candidate MVP. It would reuse the four visual concepts and show a clear explanation of how feedback is generated.
 
-In scope: optional selection, icon plus text feedback, reset, keyboard access, mobile layout and clear limitations. Out of scope: camera or microphone access, automatic emotion inference, persistent mood tracking, clinical advice, accounts, and claims about model accuracy. The proposed MVP is not currently implemented.
+In scope: optional selection, icon plus text feedback, reset, keyboard access, mobile layout and clear limitations. Out of scope: camera or microphone access, automatic emotion inference, persistent mood tracking, clinical advice, accounts, and claims about model accuracy. The proposed manual MVP is not currently implemented; it may serve as a fallback in a future redevelopment. Any optional classifier-driven interaction is a separate proposed increment, subject to input validation, consent, data provenance and model evaluation. The original academic prototype is distinct from these proposals.
+
+## 5a. Recovery evidence and roadmap decision
+
+The recovered classifier ran locally with TensorFlow.js 4.22.0 (538,708 parameters). Three uniform images without faces all received Sad as the highest-scoring class, including a white image with 90.24%. These tests do not establish accuracy. Prioritize input validation, uncertainty handling, voluntary participation and evaluation before any new interactive release. The current portfolio release is documentation-first; redevelopment is deferred.
 
 ## 6. Success measures (proposed, not measured)
 
@@ -58,6 +62,6 @@ Targets are provisional design goals, not measured outcomes or statistically val
 
 ## 8. Delivery and attribution
 
-The existing academic project is jointly credited. Individual contributions to the original project, application technology, and original validation are not established by the available source files. Add a factual contribution statement after confirmation by the authors. Keep retrospective documentation and future proposals clearly separate from the original deliverable.
+The existing academic project is jointly credited. The original presentation documents the application technology; individual contributions and original quantitative validation remain unconfirmed. Add a factual contribution statement after confirmation by the authors. Keep retrospective documentation and future proposals clearly separate from the original deliverable.
 
 See the [proposed product backlog](product-backlog.md) for prioritized next steps.
