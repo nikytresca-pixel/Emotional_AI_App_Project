@@ -1,41 +1,51 @@
-/* Shared decorative background; not an AI model. */
-function createNeuralNetwork() {
-    const container = $('#neuralBg');
-    const nodes = [];
-    const numNodes = 20;
-    // Create nodes
-    for (let i = 0; i < numNodes; i++) {
-        const node = $('<div class="neural-node"></div>');
-        const x = Math.random() * 100;
-        const y = Math.random() * 100;
-        node.css({
-            left: x + '%',
-            top: y + '%'
+/* Optional decorative enhancement. This is not an AI model. */
+(() => {
+    'use strict';
+    const background = document.getElementById('neuralBg');
+    if (!background || !window.matchMedia) return;
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    function drawNetwork() {
+        background.replaceChildren();
+        if (motion.matches) return;
+        const { width, height } = background.getBoundingClientRect();
+        if (!width || !height) return;
+        const fragment = document.createDocumentFragment();
+        const nodes = Array.from({ length: 20 }, () => ({
+            x: Math.random() * width,
+            y: Math.random() * height
+        }));
+        const limit = Math.min(width, height) * 0.4;
+        nodes.forEach((a, i) => {
+            nodes.slice(i + 1).forEach(b => {
+                const dx = b.x - a.x;
+                const dy = b.y - a.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance >= limit) return;
+                const line = document.createElement('div');
+                line.className = 'neural-connection';
+                Object.assign(line.style, {
+                    left: `${a.x}px`, top: `${a.y}px`,
+                    width: `${distance}px`,
+                    transform: `rotate(${Math.atan2(dy, dx)}rad)`
+                });
+                fragment.appendChild(line);
+            });
         });
-        container.append(node);
-        nodes.push({element: node, x: x, y: y});
+        nodes.forEach(({ x, y }) => {
+            const node = document.createElement('div');
+            node.className = 'neural-node';
+            Object.assign(node.style, { left: `${x}px`, top: `${y}px` });
+            fragment.appendChild(node);
+        });
+        background.appendChild(fragment);
     }
-    // Create connections between nearby nodes
-    nodes.forEach((node1, i) => {
-        nodes.forEach((node2, j) => {
-            if (i < j) {
-                const distance = Math.sqrt(
-                    Math.pow(node2.x - node1.x, 2) +
-                    Math.pow(node2.y - node1.y, 2)
-                );
-                if (distance < 30) {
-                    const connection = $('<div class="neural-connection"></div>');
-                    const angle = Math.atan2(node2.y - node1.y, node2.x - node1.x) * 180 / Math.PI;
-                    connection.css({
-                        left: node1.x + '%',
-                        top: node1.y + '%',
-                        width: distance + '%',
-                        transform: 'rotate(' + angle + 'deg)',
-                        animationDelay: Math.random() * 3 + 's'
-                    });
-                    container.append(connection);
-                }
-            }
-        });
+
+    drawNetwork();
+    let pending;
+    window.addEventListener('resize', () => {
+        clearTimeout(pending);
+        pending = setTimeout(drawNetwork, 150);
     });
-}
+    if (motion.addEventListener) motion.addEventListener('change', drawNetwork);
+})();

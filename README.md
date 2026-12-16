@@ -31,14 +31,14 @@ deliverable from proposed future developments.
 ## Technology
 
 - HTML5 and CSS3
-- JavaScript and jQuery
+- Vanilla JavaScript (no external JavaScript library required)
 - Responsive layout and animated visual elements
 
 ## Project structure
 
 - Root HTML files: website pages and legacy homepage redirect.
 - `assets/css/`: shared, page-specific and accessibility styles.
-- `assets/js/`: shared decorative background and page-specific interactions.
+- `assets/js/`: optional shared decorative background.
 - `assets/images/`: images used by the website and favicon.
 - Unused original media remain at the repository root pending rights and privacy review.
 
@@ -52,7 +52,7 @@ cd Emotional_AI_App_Project
 python3 -m http.server 8000
 ```
 
-Open <http://localhost:8000/> in a browser. Some fonts, images, and scripts are loaded from third-party services and require an internet connection.
+Open <http://localhost:8000/> in a browser. The core navigation and content work without JavaScript. The decorative background uses local JavaScript; external fonts and some illustrative images still require an internet connection.
 
 ## Responsible AI and limitations
 

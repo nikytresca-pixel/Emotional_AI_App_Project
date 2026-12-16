@@ -22,3 +22,21 @@ img { max-width: 100%; }
     .neural-bg { display: none; }
     .menu, .container, .section, .paragraph-card, h1, h2, .subtitle-wrapper { opacity: 1 !important; transform: none !important; }
 }
+
+/* Progressive enhancement: content has a stable layout without scripts. */
+body .menu, body .container, body h1, body h2, body .subtitle-wrapper {
+    opacity: 1;
+    transform: none;
+}
+body .section:not(:hover), body .paragraph-card:not(:hover),
+body .paragraph-card:nth-child(even):not(:hover) {
+    opacity: 1;
+    transform: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+    .container { animation: content-enter 350ms ease-out; }
+    @keyframes content-enter {
+        from { transform: translateY(8px); }
+        to { transform: none; }
+    }
+}
