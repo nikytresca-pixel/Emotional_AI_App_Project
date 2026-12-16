@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Future of HCI | Emotional AI</title>
-    
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- jQuery -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
+
     <style>
         :root {
             --primary-dark: #0f172a;
@@ -149,7 +149,7 @@
                 opacity: 1;
                 transform: translateX(-50%) translateY(5px);
             }
-        } 
+        }
         .dropdown-content a {
             display: block;
             padding: 12px 25px;
@@ -219,7 +219,7 @@
             width: 100px;
             height: 3px;
             background: linear-gradient(90deg, var(--accent-purple), transparent);
-        }   
+        }
         .section p {
             line-height: 2;
             color: var(--text-muted);
@@ -282,15 +282,15 @@
             header h1 {
                 font-size: 2rem;
             }
-            
+
             .section {
                 padding: 30px 25px;
             }
-            
+
             .ai-features {
                 grid-template-columns: 1fr;
             }
-            
+
             .ai-demo {
                 padding: 30px 20px;
             }
@@ -346,12 +346,12 @@
         <div class="section" id="ai-introduction">
             <h2>The AI Revolution in HCI</h2>
             <p>
-                Artificial Intelligence is fundamentally transforming how humans interact with computers. 
-                Modern AI systems can understand natural language, recognize patterns, learn from experience, 
+                Artificial Intelligence is fundamentally transforming how humans interact with computers.
+                Modern AI systems can understand natural language, recognize patterns, learn from experience,
                 and adapt to individual users in ways that were impossible just a decade ago.
             </p>
             <p style="margin-top: 20px;">
-                This revolution goes beyond simple automation—AI enables computers to understand context, 
+                This revolution goes beyond simple automation—AI enables computers to understand context,
                 anticipate needs, and provide intelligent assistance that feels natural and intuitive.
             </p>
         </div>
@@ -361,21 +361,21 @@
                 <div class="ai-card">
                     <h3>🎯 Computer Vision</h3>
                     <p>
-                        Advanced image recognition allows interfaces to understand visual context, enabling gesture control, 
+                        Advanced image recognition allows interfaces to understand visual context, enabling gesture control,
                         facial recognition, and augmented reality experiences.
                     </p>
                 </div>
                 <div class="ai-card">
                     <h3>🧠 Machine Learning</h3>
                     <p>
-                        Systems that learn from user behavior can personalize experiences, predict needs, 
+                        Systems that learn from user behavior can personalize experiences, predict needs,
                         and continuously improve their performance over time.
                     </p>
                 </div>
                 <div class="ai-card">
                     <h3>🤝 Emotion Recognition</h3>
                     <p>
-                        Affective computing explores ways of estimating and responding to emotional cues, 
+                        Affective computing explores ways of estimating and responding to emotional cues,
                         creating more empathetic and responsive interfaces.
                     </p>
                 </div>
@@ -393,27 +393,27 @@
         <div class="section" id="challenges">
             <h2>Challenges and Considerations</h2>
             <p>
-                While AI brings tremendous opportunities to HCI, it also presents important challenges. 
-                Privacy concerns, algorithmic bias, transparency, and the need for human oversight are 
+                While AI brings tremendous opportunities to HCI, it also presents important challenges.
+                Privacy concerns, algorithmic bias, transparency, and the need for human oversight are
                 critical considerations as we design AI-powered interfaces.
             </p>
             <p style="margin-top: 20px;">
-                The future of HCI must balance the power of AI with ethical design principles that 
-                prioritize user agency, fairness, and trust. Successful AI-powered interfaces will 
+                The future of HCI must balance the power of AI with ethical design principles that
+                prioritize user agency, fairness, and trust. Successful AI-powered interfaces will
                 augment human capabilities rather than replace human decision-making.
             </p>
         </div>
         <div class="section" id="future-vision">
             <h2>Vision for Tomorrow</h2>
             <p>
-                The future of Human–Computer Interaction powered by AI promises interfaces that are 
-                invisible, intuitive, and intelligent. Imagine systems that understand your intent 
-                before you articulate it, adapt to your working style automatically, and seamlessly 
+                The future of Human–Computer Interaction powered by AI promises interfaces that are
+                invisible, intuitive, and intelligent. Imagine systems that understand your intent
+                before you articulate it, adapt to your working style automatically, and seamlessly
                 blend digital and physical experiences.
             </p>
             <p style="margin-top: 20px;">
-                From brain-computer interfaces to ambient computing environments, AI will enable 
-                new modalities of interaction that feel less like using a computer and more like 
+                From brain-computer interfaces to ambient computing environments, AI will enable
+                new modalities of interaction that feel less like using a computer and more like
                 collaborating with an intelligent assistant that truly understands you.
             </p>
         </div>
@@ -421,7 +421,7 @@
     <footer>
         © Human Computer Interaction | The Future is Now
     </footer>
-    
+
     <script>
         $(document).ready(function() {
             // Create neural network animation
@@ -446,7 +446,7 @@
                     nodes.forEach((node2, j) => {
                         if (i < j) {
                             const distance = Math.sqrt(
-                                Math.pow(node2.x - node1.x, 2) + 
+                                Math.pow(node2.x - node1.x, 2) +
                                 Math.pow(node2.y - node1.y, 2)
                             );
                             if (distance < 30) {

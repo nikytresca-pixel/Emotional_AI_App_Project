@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Why the User Matters | Emotional AI</title>
-    
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- jQuery -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
+
     <style>
         :root {
             --primary-dark: #0f172a;
@@ -151,7 +151,7 @@
                 opacity: 1;
                 transform: translateX(-50%) translateY(5px);
             }
-        } 
+        }
         .dropdown-content a {
             display: block;
             padding: 12px 25px;
@@ -304,22 +304,22 @@
         <div class="section">
             <h2>The Central Role of the User</h2>
             <p>
-                Human-computer interaction (HCI) refers to a user-centered approach of design and development 
-                that optimizes synergy between human and computer. We can compare HCI to a continuous cycle, 
+                Human-computer interaction (HCI) refers to a user-centered approach of design and development
+                that optimizes synergy between human and computer. We can compare HCI to a continuous cycle,
                 as each human action is followed by a response of the computer, and after that we act again.
             </p>
             <br>
             <p>
-                Rather than designing technology for technology's sake, HCI prioritizes the needs, goals, 
-                and limitations of the user. This involves extensive research into human factors, cognitive 
+                Rather than designing technology for technology's sake, HCI prioritizes the needs, goals,
+                and limitations of the user. This involves extensive research into human factors, cognitive
                 psychology, social sciences, and design principles.
             </p>
         </div>
         <div class="section">
             <h2>Responsive Design: Ensuring Consistent User Experience</h2>
             <p>
-                Responsive design is an approach to web design which aims at allowing desktop pages to be 
-                viewed in response to the size of the screen, in order to facilitate usability, navigation 
+                Responsive design is an approach to web design which aims at allowing desktop pages to be
+                viewed in response to the size of the screen, in order to facilitate usability, navigation
                 and information seeking.
             </p>
             <br>
@@ -335,8 +335,8 @@
         <div class="section">
             <h2>The Use of Graphical and Interaction Elements</h2>
             <p>
-                In Human–Computer Interaction, responsive design is not only about screen size, but about 
-                adapting the interface to users, contexts, and devices. Graphical and interaction elements 
+                In Human–Computer Interaction, responsive design is not only about screen size, but about
+                adapting the interface to users, contexts, and devices. Graphical and interaction elements
                 play a central role in this adaptation.
             </p>
             <br>
@@ -361,7 +361,7 @@
                     </td>
                     <td class="text-cell">
                         <strong>Sad Emotion:</strong>
-                        More than just an icon, it's a visual hug, representing empathy, support, and emotional care. Across all devices, it works to communicate 
+                        More than just an icon, it's a visual hug, representing empathy, support, and emotional care. Across all devices, it works to communicate
                         reassurance and put human values first. This simple expression of care is key to building trust and a genuine emotional connection.
                     </td>
                 </tr>
@@ -373,7 +373,7 @@
                     </td>
                     <td class="text-cell">
                         <strong>Angry Emotion:</strong>
-                        This icon is designed for moments of frustration. It represents a deep breath and a step toward calmness. Across all devices, it gently 
+                        This icon is designed for moments of frustration. It represents a deep breath and a step toward calmness. Across all devices, it gently
                         communicates emotional feedback, allowing users to recognize and settle their feelings with just a glance.
                     </td>
                 </tr>
@@ -385,7 +385,7 @@
                     </td>
                     <td class="text-cell">
                         <strong>Bored Emotion:</strong>
-                        This heart icon is a spark of joy, designed to lift spirits and re-engage. Across all devices, it delivers an instant boost of friendly energy, 
+                        This heart icon is a spark of joy, designed to lift spirits and re-engage. Across all devices, it delivers an instant boost of friendly energy,
                         helping to turn a moment of boredom into one of connection and appreciation.
                     </td>
                 </tr>
@@ -419,7 +419,7 @@
                     nodes.forEach((node2, j) => {
                         if (i < j) {
                             const distance = Math.sqrt(
-                                Math.pow(node2.x - node1.x, 2) + 
+                                Math.pow(node2.x - node1.x, 2) +
                                 Math.pow(node2.y - node1.y, 2)
                             );
                             if (distance < 30) {
@@ -431,7 +431,7 @@
                                     width: distance + '%',
                                     transform: 'rotate(' + angle + 'deg)',
                                     animationDelay: Math.random() * 3 + 's'
-                                });                   
+                                });
                                 container.append(connection);
                             }
                         }
@@ -472,7 +472,7 @@
             // Parallax effect on mouse move
             $(document).mousemove(function(e) {
                 const moveX = (e.pageX - $(window).width() / 2) / 50;
-                const moveY = (e.pageY - $(window).height() / 2) / 50; 
+                const moveY = (e.pageY - $(window).height() / 2) / 50;
                 $('.subtitle-wrapper img').css({
                     transform: `translate(${moveX}px, ${moveY}px) scale(1.05)`
                 });

@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>App Concept | Emotional AI</title>
-    
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- jQuery -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
+
     <style>
         :root {
             --primary-dark: #0f172a;
@@ -143,7 +143,7 @@
                 opacity: 1;
                 transform: translateX(-50%) translateY(5px);
             }
-        } 
+        }
         .dropdown-content a {
             display: block;
             padding: 12px 25px;
@@ -169,7 +169,7 @@
             box-shadow: 0 25px 100px rgba(0, 0, 0, 0.3);
             opacity: 0;
             transform: translateY(30px);
-        }  
+        }
         .section img {
             display: block;       /* elimina spazi fantasma */
             max-width: 100%;
@@ -261,7 +261,7 @@
                     nodes.forEach((node2, j) => {
                         if (i < j) {
                             const distance = Math.sqrt(
-                                Math.pow(node2.x - node1.x, 2) + 
+                                Math.pow(node2.x - node1.x, 2) +
                                 Math.pow(node2.y - node1.y, 2)
                             );
                             if (distance < 30) {
@@ -273,7 +273,7 @@
                                     width: distance + '%',
                                     transform: 'rotate(' + angle + 'deg)',
                                     animationDelay: Math.random() * 3 + 's'
-                                });                   
+                                });
                                 container.append(connection);
                             }
                         }

@@ -1,16 +1,16 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Team | Emotional AI</title>
-    
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- jQuery -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
+
     <style>
         :root {
             --primary-dark: #0f172a;
@@ -143,7 +143,7 @@
                 opacity: 1;
                 transform: translateX(-50%) translateY(5px);
             }
-        } 
+        }
         .dropdown-content a {
             display: block;
             padding: 12px 25px;
@@ -202,7 +202,7 @@
         }
         .paragraph-card:hover img {
             transform: scale(1.1) rotate(-3deg);
-        }       
+        }
         .section p {
             line-height: 2;
             color: var(--text-muted);
@@ -288,7 +288,7 @@
                     node.css({
                         left: x + '%',
                         top: y + '%'
-                    });   
+                    });
                     container.append(node);
                     nodes.push({element: node, x: x, y: y});
                 }
@@ -297,7 +297,7 @@
                     nodes.forEach((node2, j) => {
                         if (i < j) {
                             const distance = Math.sqrt(
-                                Math.pow(node2.x - node1.x, 2) + 
+                                Math.pow(node2.x - node1.x, 2) +
                                 Math.pow(node2.y - node1.y, 2)
                             );
                             if (distance < 30) {
@@ -309,7 +309,7 @@
                                     width: distance + '%',
                                     transform: 'rotate(' + angle + 'deg)',
                                     animationDelay: Math.random() * 3 + 's'
-                                });                   
+                                });
                                 container.append(connection);
                             }
                         }

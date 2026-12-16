@@ -6,7 +6,7 @@
     <title>Emotional AI | Human–Computer Interaction</title>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
+
     <style>
         :root {
             --primary-dark: #0f172a;
@@ -46,13 +46,13 @@
             background: var(--accent-cyan);
             border-radius: 50%;
             box-shadow: 0 0 10px var(--accent-cyan);
-        }  
+        }
         .neural-connection {
             position: absolute;
             height: 1px;
             background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
             transform-origin: left center;
-        }   
+        }
         /* Header */
         header {
             position: relative;
@@ -61,7 +61,7 @@
             padding: 80px 20px 60px;
             color: white;
             isolation: isolate;
-        }  
+        }
         header h1 {
             font-family: 'Space Mono', monospace;
             margin: 0;
@@ -70,7 +70,7 @@
             letter-spacing: -1px;
             color: #ffffff;
             text-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
-        } 
+        }
         /* Navigation */
         .menu {
             position: relative;
@@ -90,7 +90,7 @@
             background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(10px);
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-        }  
+        }
         .menu li {
             list-style: none;
             position: relative;
@@ -115,10 +115,10 @@
             height: 2px;
             background: var(--accent-cyan);
             transition: width 0.3s ease;
-        } 
+        }
         .menu a:hover::after {
             width: 100%;
-        } 
+        }
         /* Dropdown */
         .dropdown-content {
             display: none;
@@ -143,7 +143,7 @@
                 opacity: 1;
                 transform: translateX(-50%) translateY(5px);
             }
-        } 
+        }
         .dropdown-content a {
             display: block;
             padding: 12px 25px;
@@ -184,8 +184,8 @@
         }
         .subtitle-wrapper {
             display: flex;
-            align-items: center;      
-            justify-content: center;  
+            align-items: center;
+            justify-content: center;
             gap: 30px;
             max-width: 1200px;
             margin: 0 auto 80px;
@@ -343,10 +343,10 @@
         </ul>
     </nav>
     <!-- Main Content -->
-    <div class="container"> 
+    <div class="container">
         <div class="subtitle-wrapper">
             <h2>
-                "How technological evolution can progressively focus on people and user interaction, 
+                "How technological evolution can progressively focus on people and user interaction,
                 not just technology."
             </h2>
             <img src="HCI immagine.png" alt="HCI illustration">
@@ -355,7 +355,7 @@
             <img src="immagine 4.jpg" alt="Evolution of HCI">
             <p>
                 <a class="inline-title" href="Evolution.html">The Evolution of Human Computer Interaction</a>
-                Discover how technological progress has reshaped the way we interact with computers, 
+                Discover how technological progress has reshaped the way we interact with computers,
                 from command-line interfaces to intuitive touchscreens and voice assistants.
             </p>
         </div>
@@ -363,15 +363,15 @@
             <img src="Immagine 1.jpg" alt="User importance">
             <p>
                 <a class="inline-title" href="User.html">Why is the User So Important?</a>
-                The user is crucial in Human–Computer Interaction. Design decisions must be driven 
+                The user is crucial in Human–Computer Interaction. Design decisions must be driven
                 by human needs, cognitive abilities, and behavioral patterns.
             </p>
-        </div>        
+        </div>
         <div class="paragraph-card" data-card="3">
             <img src="immagine 3.gif" alt="The future of HCI: AI">
             <p>
                 <a class="inline-title" href="Future.html">The Future of HCI: Artificial Intelligence</a>
-                Artificial Intelligence is revolutionizing Human–Computer Interaction by creating 
+                Artificial Intelligence is revolutionizing Human–Computer Interaction by creating
                 systems that adapt, learn, and respond intelligently to user needs.
             </p>
         </div>
@@ -402,7 +402,7 @@
                     nodes.forEach((node2, j) => {
                         if (i < j) {
                             const distance = Math.sqrt(
-                                Math.pow(node2.x - node1.x, 2) + 
+                                Math.pow(node2.x - node1.x, 2) +
                                 Math.pow(node2.y - node1.y, 2)
                             );
                             if (distance < 30) {
@@ -414,7 +414,7 @@
                                     width: distance + '%',
                                     transform: 'rotate(' + angle + 'deg)',
                                     animationDelay: Math.random() * 3 + 's'
-                                });                   
+                                });
                                 container.append(connection);
                             }
                         }
@@ -461,7 +461,7 @@
             // Card click navigation
             $('.paragraph-card').click(function() {
                 const cardNum = $(this).data('card');
-                const pages = ['Evolution.html', 'User.html', 'Future.html']; 
+                const pages = ['Evolution.html', 'User.html', 'Future.html'];
                 $(this).css('transform', 'scale(0.95)');
                 setTimeout(() => {
                     window.location.href = pages[cardNum - 1];
@@ -470,7 +470,7 @@
             // Parallax effect on mouse move
             $(document).mousemove(function(e) {
                 const moveX = (e.pageX - $(window).width() / 2) / 50;
-                const moveY = (e.pageY - $(window).height() / 2) / 50; 
+                const moveY = (e.pageY - $(window).height() / 2) / 50;
                 $('.subtitle-wrapper img').css({
                     transform: `translate(${moveX}px, ${moveY}px) scale(1.05)`
                 });
