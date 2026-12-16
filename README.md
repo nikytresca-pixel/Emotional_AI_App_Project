@@ -19,6 +19,15 @@ The repository is a **static presentation website**, not a standalone emotion-re
 | [App concept](Download.html) | Application concept and availability status |
 | [Team](Contact.html) | Project authors |
 
+## Product Management Case Study
+
+This retrospective case study explores the product management
+dimension of Emotional AI, distinguishing the existing academic
+deliverable from proposed future developments.
+
+- [Product Case Study](docs/product-case-study.md) — Product vision, user needs, MVP scope, success metrics and Responsible AI.
+- [Product Backlog & Roadmap](docs/product-backlog.md) — Prioritized user stories, acceptance criteria and delivery planning.
+
 ## Technology
 
 - HTML5 and CSS3
