@@ -1,0 +1,24 @@
+/* Shared usability improvements; loaded after page-specific styles. */
+.neural-bg { pointer-events: none; }
+.menu > ul { flex-wrap: wrap; justify-content: center; gap: 1rem 1.5rem; padding: 1rem 1.5rem; max-width: 100%; }
+.menu a[aria-current="page"] { text-decoration: underline; text-underline-offset: .35em; }
+a:focus-visible { outline: 3px solid #06b6d4; outline-offset: 4px; }
+.paragraph-card .inline-title[href] { text-decoration: underline; text-underline-offset: .2em; }
+.paragraph-card { cursor: auto; }
+img { max-width: 100%; }
+@media (max-width: 768px) {
+    .menu { padding: 12px; }
+    .menu > ul { border-radius: 20px; gap: .75rem; padding: 12px; }
+    .menu a { font-size: .85rem; }
+    .container { max-width: calc(100% - 24px); padding: 20px; margin-left: auto; margin-right: auto; }
+    .subtitle-wrapper, .ai-cards, .app-images { flex-wrap: wrap; }
+    .ai-card { flex-basis: 100%; min-width: 0; }
+    #App { padding: 25px; }
+    .section { overflow-wrap: anywhere; }
+    table { display: block; overflow-x: auto; max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .neural-bg { display: none; }
+    .menu, .container, .section, .paragraph-card, h1, h2, .subtitle-wrapper { opacity: 1 !important; transform: none !important; }
+}

@@ -25,6 +25,14 @@ The repository is a **static presentation website**, not a standalone emotion-re
 - JavaScript and jQuery
 - Responsive layout and animated visual elements
 
+## Project structure
+
+- Root HTML files: website pages and legacy homepage redirect.
+- `assets/css/`: shared, page-specific and accessibility styles.
+- `assets/js/`: shared decorative background and page-specific interactions.
+- `assets/images/`: images used by the website and favicon.
+- Unused original media remain at the repository root pending rights and privacy review.
+
 ## Run locally
 
 Clone the repository and serve the files using Python 3 (no Python packages or build step required):
@@ -48,7 +56,7 @@ Open <http://localhost:8000/> in a browser. Some fonts, images, and scripts are 
 
 - Document the intended audience, user needs, and product requirements.
 - Add an independently verified app demo and screenshots, if available and authorized.
-- Separate shared styles and scripts into dedicated files; improve keyboard navigation and accessibility.
+- Evaluate keyboard navigation, responsive layout and accessibility in multiple browsers.
 - Verify image attribution, external dependencies, and publication permissions.
 - Document individual team contributions and any usability evaluation with supporting evidence.
 
